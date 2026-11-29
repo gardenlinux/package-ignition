@@ -1,15 +1,17 @@
+diff --git a/debian/control b/debian/control
+index 04daeb4c..e378c01f 100644
 --- a/debian/control
 +++ b/debian/control
-@@ -8,7 +8,11 @@
+@@ -8,7 +8,11 @@ Build-Depends: debhelper-compat (= 13),
                 dh-exec,
                 dh-golang,
                 golang-any,
 -               golang-github-aws-aws-sdk-go-dev,
 +               golang-github-aws-aws-sdk-go-v2-dev,
 +               golang-github-azure-azure-sdk-for-go-dev,
-+               golang-github-containers-libhvee-dev,
 +               golang-github-mdlayher-vsock-dev,
-+               golang-github-opencontainers-selinux-dev, 
++               golang-github-opencontainers-selinux-dev,
++               golang-github-cyphar-filepath-securejoin-dev,
                 golang-github-beevik-etree-dev,
                 golang-github-coreos-go-json-dev,
                 golang-github-coreos-go-systemd-dev,

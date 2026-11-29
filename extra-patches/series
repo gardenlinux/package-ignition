@@ -1,5 +1,6 @@
 gomodsum.patch
 selinux.patch
 uuid.patch
-url.patch
 ignition.patch
+vendor-libhvee.patch
+vendor-clarketm.patch
