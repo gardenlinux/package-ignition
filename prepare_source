@@ -10,6 +10,7 @@ apt_src --ignore-orig ignition
 apply_patches
 import_upstream_patches extra-patches
 
+message="Update to $version_orig"
 version="$version_orig-0"
 version_suffix="gl4~bp1877"
 
